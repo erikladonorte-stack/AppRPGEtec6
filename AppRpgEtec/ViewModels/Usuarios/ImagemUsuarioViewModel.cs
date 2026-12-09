@@ -14,7 +14,7 @@ namespace AppRpgEtec.ViewModels.Usuarios
     public class ImagemUsuarioViewModel : BaseViewModel
     {
         private UsuarioService uService;
-        private static string conexaoAzureStorage = "";
+        private static string conexaoAzureStorage = "cole aqui";
         
         private static string container = "arquivos"; //nome do container criado
 

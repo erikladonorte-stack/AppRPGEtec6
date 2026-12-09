@@ -14,7 +14,7 @@ namespace AppRpgEtec.ViewModels.Usuarios
     public class ImagemUsuarioViewModel : BaseViewModel
     {
         private UsuarioService uService;
-        private static string conexaoAzureStorage = "DefaultEndpointsProtocol=https;AccountName=etecstorageluiz;AccountKey=DG56I9Z2zW4urg4lRXVqns6uutYv6q0Q5pDrcP1Yn36WGYtjEXKovu1f3VV6hbtAFhq9dVXjesVd+AStoMbrAA==;EndpointSuffix=core.windows.net";
+        private static string conexaoAzureStorage = "";
         
         private static string container = "arquivos"; //nome do container criado
 
